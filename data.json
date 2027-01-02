@@ -1,6 +1,4 @@
-{"at":"2027-01-01T06:22:43Z","until":"2027-01-07","info":"Süper Kupa 4-9 Ocak, Süper Lig 15 Ocak'ta.","matches":[
-{"t":"2027-01-01T19:30","home":"Al Nassr","away":"Al Hilal","league":"Suudi Ligi","channel":"S Sport Plus","note":"","temp":16,"sky":"clear_night"},
-{"t":"2027-01-01T23:00","home":"Leeds","away":"Everton","league":"Premier Lig","channel":"beIN SPORTS 3","note":"","temp":2,"sky":"clear_night"},
+{"at":"2027-01-02T06:23:00Z","until":"2027-01-08","info":"Süper Kupa finali 9 Ocak, Süper Lig 15 Ocak","matches":[
 {"t":"2027-01-02T04:30","home":"Rockets","away":"Mavericks","league":"NBA","channel":"S Sport","note":"","temp":null,"sky":""},
 {"t":"2027-01-02T14:30","home":"Cagliari","away":"Genoa","league":"Serie A","channel":"S Sport 2","note":"","temp":17,"sky":"cloud"},
 {"t":"2027-01-02T15:30","home":"Brighton","away":"Man United","league":"Premier Lig","channel":"beIN SPORTS 3","note":"","temp":4,"sky":"clear"},
@@ -29,17 +27,17 @@
 {"t":"2027-01-03T15:00","home":"Rangers","away":"Celtic","league":"İskoçya","channel":"S Sport Plus","note":"","temp":3,"sky":"drizzle"},
 {"t":"2027-01-03T16:00","home":"Villarreal","away":"Sevilla","league":"La Liga","channel":"S Sport","note":"","temp":16,"sky":"cloud"},
 {"t":"2027-01-03T17:00","home":"Chelsea","away":"Newcastle","league":"Premier Lig","channel":"beIN SPORTS 3","note":"","temp":4,"sky":"cloud"},
-{"t":"2027-01-03T17:00","home":"Le Mans","away":"Lyon","league":"Ligue 1","channel":"beIN SPORTS 4","note":"Tek kaynak","temp":6,"sky":"partly"},
+{"t":"2027-01-03T17:00","home":"Le Mans","away":"Lyon","league":"Ligue 1","channel":"beIN SPORTS 4","note":"","temp":6,"sky":"partly"},
 {"t":"2027-01-03T17:00","home":"Como","away":"Lecce","league":"Serie A","channel":"S Sport 2","note":"","temp":8,"sky":"clear"},
 {"t":"2027-01-03T17:00","home":"Udinese","away":"Atalanta","league":"Serie A","channel":"S Sport Plus","note":"","temp":6,"sky":"cloud"},
 {"t":"2027-01-03T18:15","home":"Real Madrid","away":"Getafe","league":"La Liga","channel":"S Sport","note":"","temp":9,"sky":"rain"},
-{"t":"2027-01-03T19:15","home":"Lille","away":"Strasbourg","league":"Ligue 1","channel":"beIN SPORTS 4","note":"Tek kaynak","temp":4,"sky":"cloud"},
-{"t":"2027-01-03T19:15","home":"Paris FC","away":"Le Havre","league":"Ligue 1","channel":"beIN SPORTS 2","note":"Tek kaynak","temp":5,"sky":"partly"},
+{"t":"2027-01-03T19:15","home":"Lille","away":"Strasbourg","league":"Ligue 1","channel":"beIN SPORTS 4","note":"","temp":4,"sky":"cloud"},
+{"t":"2027-01-03T19:15","home":"Paris FC","away":"Le Havre","league":"Ligue 1","channel":"beIN SPORTS 2","note":"","temp":5,"sky":"partly"},
 {"t":"2027-01-03T19:30","home":"Man City","away":"Tottenham","league":"Premier Lig","channel":"beIN SPORTS 3","note":"","temp":4,"sky":"drizzle"},
 {"t":"2027-01-03T20:00","home":"Parma","away":"Napoli","league":"Serie A","channel":"S Sport 2","note":"","temp":4,"sky":"cloud"},
 {"t":"2027-01-03T20:30","home":"Malaga","away":"Elche","league":"La Liga","channel":"S Sport Plus","note":"","temp":19,"sky":"cloud"},
 {"t":"2027-01-03T20:30","home":"Racing Santander","away":"Athletic Bilbao","league":"La Liga","channel":"S Sport","note":"","temp":8,"sky":"rain"},
-{"t":"2027-01-03T22:45","home":"Lens","away":"PSG","league":"Ligue 1","channel":"beIN SPORTS 4","note":"Tek kaynak","temp":2,"sky":"snow"},
+{"t":"2027-01-03T22:45","home":"Lens","away":"PSG","league":"Ligue 1","channel":"beIN SPORTS 4","note":"","temp":2,"sky":"snow"},
 {"t":"2027-01-03T22:45","home":"Bologna","away":"Juventus","league":"Serie A","channel":"S Sport 2","note":"","temp":3,"sky":"cloud"},
 {"t":"2027-01-03T23:00","home":"Celta Vigo","away":"Deportivo","league":"La Liga","channel":"S Sport","note":"","temp":14,"sky":"rain"},
 {"t":"2027-01-04T03:00","home":"Rockets","away":"Cavaliers","league":"NBA","channel":"S Sport","note":"","temp":null,"sky":""},
@@ -74,5 +72,9 @@
 {"t":"2027-01-07T20:30","home":"Anadolu Efes","away":"Fenerbahçe","league":"EuroLeague","channel":"S Sport","note":"","temp":null,"sky":""},
 {"t":"2027-01-07T20:30","home":"Sassuolo","away":"Udinese","league":"Serie A","channel":"S Sport Plus","note":"","temp":6,"sky":"clear_night"},
 {"t":"2027-01-07T22:45","home":"Napoli","away":"Cagliari","league":"Serie A","channel":"S Sport Plus","note":"","temp":12,"sky":"partly_night"},
-{"t":"2027-01-07T23:00","home":"Man United","away":"Newcastle","league":"Premier Lig","channel":"beIN CONNECT","note":"Kanal netleşmedi","temp":2,"sky":"clear_night"}
+{"t":"2027-01-07T23:00","home":"Man United","away":"Newcastle","league":"Premier Lig","channel":"beIN CONNECT","note":"Kanal netleşmedi","temp":2,"sky":"clear_night"},
+{"t":"2027-01-08T20:00","home":"Bursaspor","away":"Bodrum FK","league":"1. Lig","channel":"TRT Spor","note":"","temp":null,"sky":""},
+{"t":"2027-01-08T22:30","home":"Dortmund","away":"Mainz","league":"Bundesliga","channel":"S Sport Plus","note":"","temp":null,"sky":""},
+{"t":"2027-01-08T23:00","home":"Elche","away":"Getafe","league":"La Liga","channel":"S Sport Plus","note":"","temp":null,"sky":""},
+{"t":"2027-01-09T03:00","home":"76ers","away":"Heat","league":"NBA","channel":"S Sport","note":"","temp":null,"sky":""}
 ]}
